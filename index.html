@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link type="image/png" sizes="16x16" rel="icon" href="icons8-login-96.png">
+
+    <!-- Favicon to avoid 404 error -->
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Firebase authentication script -->
+    <script type="module" src="firebaseauth.js"></script>
+    <script src="https://kit.fontawesome.com/0e87770a46.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Sign In Form -->
+    <div class="container" id="signIn">
+        <h2 class="form-title">Sign In</h2>
+        <form id="signInForm">
+            <div id="signInMessage" class="messageDiv"></div>
+            <div class="input-group">
+                <i class="fa-solid fa-kit-medical"></i>
+                <input type="text" id="Kit_no" name="kitId" placeholder="Kit ID" required>
+                <label for="Kit_no">Kit ID</label>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="Gmail Address" required>
+                <label for="email">Gmail Address</label>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-key"></i>
+                <input type="password" id="password" name="password" placeholder="Password" required>
+                <label for="password">Password</label>
+            </div>
+            <button id="submitSignIn" type="submit">Login</button>
+            <p>Are you a doctor? <button id="doctorLoginButton">Doctor Login</button></p>
+            <script>
+                document.getElementById('doctorLoginButton').addEventListener('click', () => {
+                window.location.href = 'doclog.html';
+    });
+</script>
+            <p>Don't have an account? <button id="signUpButton" type="button">Sign Up</button></p>
+        </form>
+    </div>
+
+    <!-- Sign Up Form -->
+    <div class="container" id="signUp" style="display: none;">
+        <h2 class="form-title">Sign Up</h2>
+        <form id="signUpForm">
+            <div id="signUpMessage" class="messageDiv"></div>
+            <div class="input-group">
+                <i class="fa-solid fa-kit-medical"></i>
+                <input type="text" id="Kit_no_signUp" name="kitId" placeholder="Kit ID" required>
+                <label for="Kit_no_signUp">Kit ID</label>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="uname" name="username" placeholder="Username" required>
+                <label for="uname">Username</label>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="rEmail" name="email" placeholder="Gmail Address" required>
+                <label for="rEmail">Gmail Address</label>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-key"></i>
+                <input type="password" id="rPassword" name="password" placeholder="Password" required>
+                <label for="rPassword">Password</label>
+            </div>
+            <button id="submitSignUp" type="submit">Sign Up</button>
+            <p>Already have an account?<button id="signInButton" type="button">Sign In</button></p>
+        </form>
+    </div>
+    
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

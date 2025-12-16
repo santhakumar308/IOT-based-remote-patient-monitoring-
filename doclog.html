@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/0e87770a46.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container"style="margin-top:130px;">
+        <h2 class="form-title">Doctor Login</h2>
+        <form id="doctorLoginForm" >
+            <div id="doctorLoginMessage" class="messageDiv"></div>
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="doctorEmail" name="email" placeholder="Doctor Email" required>
+                <label for="doctorEmail">Doctor Email</label>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-key"></i>
+                <input type="password" id="doctorPassword" name="password" placeholder="Password" required>
+                <label for="doctorPassword">Password</label>
+            </div>
+            <button id="doctorLoginButton" style="background-color: #185b92;color:white;text-decoration: none;" type="submit">Login</button>
+            <p>Don't have an account? <button id="signUpButton" type="button";>Sign Up</button></p>
+            <script>
+                document.getElementById('signUpButton').addEventListener('click', () => {
+                window.location.href = 'docsignup.html';
+    });
+</script>
+        </form>
+    </div>
+
+    <script type="module" src="firebaseauth.js"></script>
+</body>
+</html>

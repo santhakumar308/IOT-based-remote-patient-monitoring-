@@ -1,0 +1,149 @@
+/* 🌟 General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f7fc;
+}
+
+/* 🌟 Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1859b2;
+    color: white;
+    padding: 15px 30px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.logout-button {
+    background: #ef4444;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.logout-button:hover {
+    background: #dc2626;
+}
+
+/* 🌟 Main Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 🌟 Patient List */
+#patientList {
+    list-style: none;
+    padding: 0;
+}
+
+#patientList li {
+    background: #1859b2;
+    color: white;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    text-align: center;
+}
+
+#patientList li:hover {
+    background: #2563eb;
+}
+
+/* 🌟 Patient Details */
+#patientDetails {
+    margin-top: 20px;
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#patientDetails h4 {
+    color: #1e3a8a;
+}
+
+/* 🌟 Patient Readings */
+.reading-card {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border-left: 5px solid #3b82f6;
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.reading-card:hover {
+    border-left: 5px solid #2563eb;
+    transform: scale(1.02);
+}
+
+/* 🌟 Notification List */
+#notificationList {
+    list-style: none;
+    padding: 0;
+}
+
+#notificationList li {
+    background: #fcd34d;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    color: #92400e;
+}
+
+/* 🌟 Toastr.js Notification Styling */
+#toast-container > .toast-success {
+    background-color: #10b981 !important;
+    color: white !important;
+}
+
+#toast-container > .toast-error {
+    background-color: #cf3b3b !important;
+    color: white !important;
+}
+/* 🌟 Patient List (Small Buttons) */
+#patientList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+#patientList button {
+    background: #1859b2;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#patientList button:hover {
+    background: #1859b2;
+    transform: scale(1.05);
+}

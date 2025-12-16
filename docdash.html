@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard</title>
+    <link rel="stylesheet" href="dash.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-left">
+                <h2>Doctor Dashboard</h2>
+            </div>
+            <div class="navbar-right">
+                <button id="logoutButton" class="logout-button">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h3>Patient List</h3>
+            <ul id="patientList"></ul> <!-- List of patient IDs -->
+ 
+            <h3>Patient Details</h3>
+            <div id="patientDetails"></div> <!-- Selected patient data will be shown here -->
+            <!--<button id="sendTestEmailButton">Send Test Emails</button>-->
+
+
+        </div>
+    </main>
+
+    <script type="module" src="docdash.js"></script>
+</body>
+</html>
